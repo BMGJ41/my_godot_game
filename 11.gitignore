@@ -1,0 +1,8 @@
+# Godot 4+
+.godot/
+export_presets.cfg
+*.pck
+
+# 系统文件
+.DS_Store
+Thumbs.db
